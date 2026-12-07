@@ -1,0 +1,25 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs & Temporary Benchmark Output
+*.log
+benchmark-results/
+tmp/
+*.tmp
+
+# Node / Python caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets & Environment
+.env
+.env.*
+credentials.json
